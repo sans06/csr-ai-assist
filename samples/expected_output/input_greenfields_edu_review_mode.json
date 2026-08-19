@@ -1,0 +1,21 @@
+{
+  "input_warnings": [],
+  "fact_traceability": {
+    "facts_found": [
+      "ngo_name",
+      "programme_name",
+      "programme_summary",
+      "beneficiaries_count",
+      "budget_inr",
+      "duration_months",
+      "partner_name",
+      "partner_csr_focus_area",
+      "contact_person"
+    ],
+    "facts_missing_from_draft": [
+      "location"
+    ],
+    "unverified_claims": 1
+  },
+  "mode": "demo"
+}

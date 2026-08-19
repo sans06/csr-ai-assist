@@ -1,0 +1,9 @@
+# Sample input: deliberately incomplete, to demonstrate the validation +
+# escalation-on-ambiguity behaviour described in PRD.md Section 6.
+ngo_name: "Aakaar Foundation"
+programme_name: "Second-Chance Learning Centres"
+programme_summary: ""
+beneficiaries_count: 420
+budget_inr: 500
+partner_name: "Northline Bank"
+partner_csr_focus_area: "financial literacy"

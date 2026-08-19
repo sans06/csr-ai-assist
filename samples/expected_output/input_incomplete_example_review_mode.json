@@ -1,0 +1,19 @@
+{
+  "input_warnings": [
+    "Missing required field: 'programme_summary'. PRD Section 6: the tool will not invent this \u2014 you must supply it.",
+    "Ambiguity flag: budget_inr / beneficiaries_count = \u20b91 per beneficiary, which is unusually low or high. Confirm these figures before proceeding."
+  ],
+  "fact_traceability": {
+    "facts_found": [
+      "ngo_name",
+      "programme_name",
+      "beneficiaries_count",
+      "budget_inr",
+      "partner_name",
+      "partner_csr_focus_area"
+    ],
+    "facts_missing_from_draft": [],
+    "unverified_claims": 3
+  },
+  "mode": "demo"
+}

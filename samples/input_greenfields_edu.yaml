@@ -1,0 +1,15 @@
+# Sample input: education-focused CSR proposal
+# This is fabricated sample data for demo purposes — not a real NGO or partner.
+ngo_name: "Aakaar Foundation"
+programme_name: "Second-Chance Learning Centres"
+programme_summary: >
+  Aakaar runs 6 after-school learning centres in peri-urban Bengaluru for children
+  who have fallen behind grade-level literacy and numeracy. Each centre is staffed
+  by 2 trained facilitators and runs 5 days a week.
+beneficiaries_count: 420
+budget_inr: 3200000
+duration_months: 12
+partner_name: "Greenfields Retail Pvt Ltd"
+partner_csr_focus_area: "education and literacy"
+location: "Bengaluru, Karnataka"
+contact_person: "Programme Office, Aakaar Foundation"

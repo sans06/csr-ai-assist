@@ -1,0 +1,15 @@
+# Sample input: health-focused CSR proposal
+# Fabricated sample data for demo purposes — not a real NGO or partner.
+ngo_name: "Aakaar Foundation"
+programme_name: "Mobile Maternal Health Clinics"
+programme_summary: >
+  Aakaar operates 3 mobile health clinics providing prenatal check-ups, nutrition
+  counselling, and safe-delivery referrals for women in underserved rural
+  communities. Clinics run twice-weekly circuits across 18 villages.
+beneficiaries_count: 950
+budget_inr: 5400000
+duration_months: 12
+partner_name: "Wellspring Pharmaceuticals Ltd"
+partner_csr_focus_area: "maternal and child health"
+location: "Kolar district, Karnataka"
+contact_person: "Programme Office, Aakaar Foundation"
